@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>New Year 2026 Magic</title>
+    <link rel="stylesheet" href="style_magic.css">
+</head>
+<body>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-fireworks-illuminating-the-night-sky-4151-large.mp4" type="video/mp4">
+    </video>
+
+    <div class="container">
+        <div class="year-box">
+            <span>202</span>
+            <span class="changing-digit">
+                <span class="old-year">5</span>
+                <span class="new-year">6</span>
+            </span>
+        </div>
+
+        <div class="message">
+            <h1>Happy New Year</h1>
+            <p>Welcome 2026</p>
+            <p class="love">My Dear ❤️</p>
+            <button onclick="playMusic()" id="musicBtn">গান বাজাও 🎵</button>
+        </div>
+    </div>
+<video autoplay muted loop id="bg-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-fireworks-illuminating-the-night-sky-4151-large.mp4" type="video/mp4">
+</video>
+
+<audio id="myAudio" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    // এই জাদুকরী কোডটি পেজে যেকোনো জায়গায় ক্লিক করলেই গান শুরু করে দেবে
+    window.addEventListener('mouseover', function() {
+        var audio = document.getElementById("myAudio");
+        audio.play();
+    }, { once: true }); // একবার মাউস নাড়লেই গান বাজবে
+</script>
+    <audio id="myAudio" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function playMusic() {
+            var audio = document.getElementById("myAudio");
+            audio.play();
+            document.getElementById("musicBtn").style.display = "none"; // বাটনটি ভ্যানিশ হয়ে যাবে
+        }
+    </script>
+
+</body>
+</html>
